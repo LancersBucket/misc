@@ -1,7 +1,7 @@
 """Generates random words from the Soaran language"""
 import random
 
-letter_pronunciation : list[tuple[str,str]] = [
+letter_pronunciation: list[tuple[str,str]] = [
     ('a', 'ah'),  ('ai', 'eye'), ('au', 'ow'), ('d', 'duh'),    ('ď', 'juh'),
     ('e', 'eh'),  ('g', 'guh'),  ('h', 'huh'), ('i', 'ih'),     ('k', 'kuh'),
     ('l', 'l'),   ('n', 'nuh'),  ('o', 'oh'),  ('ó', 'aw'),     ('p', 'puh'),
@@ -9,11 +9,11 @@ letter_pronunciation : list[tuple[str,str]] = [
     ('t', 'tuh'), ('tx', 'tsh'), ('u', 'oo'),  ('z', 'zzz'),    ('zh', 'z-huh')
 ]
 
-def get_letter(k : int) -> str:
+def get_letter(k: int) -> str:
     """Get letter"""
     return letter_pronunciation[k][0]
 
-def get_pronunciation(k : int) -> str:
+def get_pronunciation(k: int) -> str:
     """Get pronunciation"""
     return letter_pronunciation[k][1]
 

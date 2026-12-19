@@ -1,7 +1,7 @@
 @echo off
 setlocal enabledelayedexpansion
 
-set "rootdir=Path\To\Folder"
+set "rootdir=C:\Users\freya\My Drive\DriveSyncFiles\Blue Prince"
 set "outputfile=combine.txt"
 SET "extensions=*.md"
 
